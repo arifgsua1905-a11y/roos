@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.RoOSAuto" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#0d0c11</item>
+        <item name="android:statusBarColor">#0d0c11</item>
+        <item name="android:navigationBarColor">#0d0c11</item>
+    </style>
+</resources>
